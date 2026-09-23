@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5295319691ea932b2de660c6",
+  "owner": "uuasxs",
+  "repo": "page-87f48985c70bdff4246a0758",
+  "title": "feixda",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "87f48985c70bdff4246a0758",
+      "a": "feixda",
+      "b": "稳定全球clash加速器",
+      "entity": "feixda",
+      "brand": "feixda",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5ec04651fec44f934f39cbaf4645f46e0dc6b5297ab97787030188147c28b97c",
+      "content": {
+        "primary_entity": "feixda",
+        "keyword1": "feixda",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选客户端，Windows 可用 Clash Verge，macOS 可用 ClashX Pro，Android 可选 Clash Meta，iOS 可选 Stash 或 Shadowrocket。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，导入订阅即可开始。",
+          "AI_CLOSING_TITLE": "开始配置 feixda",
+          "AI_DESCRIPTION": "，feixda 提供多档订阅方案，适配 Clash 生态客户端，流量从每月 100GB 到 1000GB，在线设备数从 3 台到 20 台，支持流媒体解锁与专线优化，可按月或按年付费。",
+          "AI_FEATURES_INTRO": "从套餐流量、设备数量与订阅周期三个角度了解 feixda 的订阅选择。",
+          "AI_FEATURES_TITLE": "选择 feixda 的实用角度",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "手机、平板、电脑可分别安装对应 Clash 客户端，同一订阅按套餐上限同时在线。",
+          "AI_FEATURE_TEXT_3": "三档均支持按年付，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合长期使用。",
+          "AI_FEATURE_TITLE_1": "套餐流量档位",
+          "AI_FEATURE_TITLE_2": "设备数量匹配",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到导入订阅的使用准备。",
+          "AI_GUIDE_TITLE": "feixda 使用步骤",
+          "AI_HERO_INTRO": "feixda 是面向 Clash 客户端的订阅服务，提供基础版、旗舰版与团队版三档方案，按流量、设备数和线路类型区分，可按月或按年付费，适合日常浏览、流媒体与游戏加速等场景。",
+          "AI_HERO_SUBTITLE": "多设备 Clash 订阅方案",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版每月 300GB，支持 5 台设备",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，支持 20 台设备",
+          "AI_PLANS_INTRO": "三档套餐按流量、设备数和线路区分，基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，均可按年付更省。",
+          "AI_PLANS_TITLE": "feixda 套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求和同时在线设备数，在基础版、旗舰版、团队版中选择合适的方案。",
+          "AI_STEP_TEXT_2": "确认设备系统，Windows、macOS、Android、iOS 分别有对应的 Clash 客户端可选。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅地址，按客户端文档完成节点选择与代理设置即可使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "确认设备适配",
+          "AI_STEP_TITLE_3": "配置订阅导入",
+          "AI_VISUAL_TITLE": "feixda 订阅方案",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "feixda 三档套餐主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备，适合个人轻量使用；旗舰版每月 300GB、5 台设备并含 IPLC 专线，适合流媒体与游戏；团队版每月 1000GB、20 台设备，适合小团队多终端。",
+          "AI_FAQ_QUESTION_2": "实际设备数量超过套餐上限会怎样？",
+          "AI_FAQ_ANSWER_2": "同时在线设备数按套餐标注执行，超出上限时新设备可能无法连接。可以先统计日常需要同时在线的手机、电脑和平板数量，再选择对应档位。",
+          "AI_FAQ_QUESTION_3": "月付与年付如何选择？",
+          "AI_FAQ_ANSWER_3": "月付适合短期试用和需求不固定的情况，年付折算下来单价更低。基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850，可先按月体验再决定是否转年付。",
+          "AI_FAQ_QUESTION_4": "订阅导入失败时先检查什么？",
+          "AI_FAQ_ANSWER_4": "先确认客户端与系统版本符合文档要求，再核对订阅地址是否完整复制、前后有无多余空格。部分客户端需要关闭再重新打开以刷新配置。",
+          "AI_FAQ_QUESTION_5": "游戏场景更适合哪一档？",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化，对延迟敏感的游戏体验更友好；团队版提供 VIP 专属高带宽节点，适合多人同时游戏或直播推流。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--1-q07a56p11enrrj87a.com",
+    "host": "xn--1-q07a56p11enrrj87a.com"
+  },
+  "file_hashes": {
+    "index.html": "776d066ad9cf2f225cfb452bc07567be429a56a5ccf3915c45fb2d31c12a0f52",
+    "sitemap.xml": "445f0d161f9c3c93dc2c34678c8169ee86083902ed79bb081034b2dc525e6ea3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0b236d0a1565c199bef18b1d393520164990a7172237edb992fb00300b12c7d4",
+    "robots.txt": "a1c9485e8791a266a8674c8adf280677de6a3d8676ac3bffcc574e002e30f1cb",
+    "e9075478a450b372ef95ca934639dac4.txt": "216b33c1a7177c42c658e4916fce03048d2efc6eda6da65b6b52242019608cf3"
+  },
+  "revision": "569da1a01a3fedf8c00b75b2e436b7165c7df7d9bf8d8f6e00b54ddea0c6bf3a"
+}
